@@ -1,0 +1,37 @@
+h1 {
+	color: rgb(39, 95, 119);
+	font-size: 60px;
+	font-family: serif;
+}
+
+p {
+	font-weight: normal;
+	font-size: 20px;
+	font-family: helvetica, "times new roman", arial, sans-serif;
+	color: rgb(61, 61, 61);
+}
+
+h2 {
+	font-size: 35px;
+	font-family: serif;
+}
+
+ul {
+	font-size: 25px;
+	font-family: sans-serif;
+}
+
+h3 {
+	font-size: 25px;
+	font-family: serif;
+}
+
+.prvni {
+	text-align: center;
+}
+
+.lastP {
+	text-align: center;
+	color: rgb(0, 70, 0);
+	font-size: 30px;
+}
